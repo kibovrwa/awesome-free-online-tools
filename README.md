@@ -127,6 +127,7 @@ Turn SRT, WebVTT, and a few meeting exports into an editable Word file or plain 
 
 - [Subtitle Tools](https://subtitletools.com/) — Browser tools to convert, resync, and clean SRT, SSA, VTT, SUP, and SUB/IDX.
 - [Subtitle Edit](https://www.nikse.dk/subtitleedit) — Free desktop editor for timing, translation, and format conversion when a single browser offset is not enough.
+- [Timed Lyrics to SRT](https://kit.chcbz.net/tools/lyric-lrc-subtitles/) — Convert one plain LRC track to SRT for free in your browser without uploading it; provide the final cue end, and use one line timestamp without metadata or per-word timing.
 
 ## ChatGPT export to Word
 

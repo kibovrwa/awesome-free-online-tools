@@ -210,6 +210,7 @@ Try a haircut, a color, a beard, a headshot, a background, or clothes. One water
 - [Squoosh](https://squoosh.app/) — Resize and recompress a photo locally in the browser, including WebP and AVIF. It does not edit a face.
 - [remove.bg](https://www.remove.bg/) — Cuts a background out. The image is uploaded, and the free result is limited to their preview tier.
 - [Cleanup.pictures](https://cleanup.pictures/) — Paint over an object, person, text, or defect and it fills the patch. Check the free limit on the page before a batch.
+- [Image Edit Boundary Checker](https://queststudio.io/free-tools/image-edit-boundary-checker) — Compare two same-size images in the browser and highlight pixels that changed outside a marked region. Free without sign-up. Reports pixel changes, without judging which edits are acceptable.
 
 ## Guides and write-ups
 

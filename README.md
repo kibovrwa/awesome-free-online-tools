@@ -206,6 +206,7 @@ Try a haircut, a color, a beard, a headshot, a background, or clothes. One water
 
 ### Other free tools
 
+- [miniPaint](https://freewebapp.pages.dev/minipaint) — Free browser image editor for editing, resizing, and converting images. No signup; it runs client-side, so your image stays on your device.
 - [Photopea](https://www.photopea.com/) — Full image editor in the tab: layers, masks, and retouching. Free to open. It is a manual editor, not a one-click hairstyle.
 - [Squoosh](https://squoosh.app/) — Resize and recompress a photo locally in the browser, including WebP and AVIF. It does not edit a face.
 - [remove.bg](https://www.remove.bg/) — Cuts a background out. The image is uploaded, and the free result is limited to their preview tier.

@@ -210,6 +210,7 @@ Try a haircut, a color, a beard, a headshot, a background, or clothes. One water
 - [Squoosh](https://squoosh.app/) — Resize and recompress a photo locally in the browser, including WebP and AVIF. It does not edit a face.
 - [remove.bg](https://www.remove.bg/) — Cuts a background out. The image is uploaded, and the free result is limited to their preview tier.
 - [Cleanup.pictures](https://cleanup.pictures/) — Paint over an object, person, text, or defect and it fills the patch. Check the free limit on the page before a batch.
+- [LobbyClip photo layout](https://www.lobbyclip.com/#studio) — Combine two photos into a free branded PNG locally in the browser; not AI video, retouching or face editing. Separate AI video generation is paid and cloud-processed.
 
 ## Guides and write-ups
 

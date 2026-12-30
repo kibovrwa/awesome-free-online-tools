@@ -86,6 +86,7 @@ Turn a sentence into a Java `.litematic` and a material list, or convert between
 - [Amulet Editor](https://www.amuletmc.com/) — Open-source world editor and converter for Java since 1.12 and Bedrock since 1.7. It edits a world you already have; it does not build from a sentence.
 - [Litematica on Modrinth](https://modrinth.com/mod/litematica) — The Fabric client mod that shows a `.litematic` as a hologram. It needs MaLiLib. It does not create the file.
 - [WorldEdit](https://enginehub.org/worldedit) — In-game editor that pastes a `.schem` as real blocks. Use it when you want the build placed, not a ghost you finish by hand.
+- [ImageToBlocks](https://imagetoblocks.com/image-to-minecraft-pixel-art/) — Convert an image locally into a flat Minecraft wall or floor and download a free `.litematic` and block list. It does not place blocks in your world.
 
 ## Snapchat Memories export
 
